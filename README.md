@@ -1,0 +1,2 @@
+# Speech-Emotion-Recognition-Using-Acoustic-Features-and-Machine-Learning-with-Real-Time-Audio-Input
+Speech Emotion Recognition system using acoustic feature extraction (MFCC, chroma, spectral contrast) and classical machine learning models (KNN, SVM, Random Forest) trained on the RAVDESS dataset. The project includes model evaluation, comparison with baselines, and a real-time audio input module for live emotion prediction.
