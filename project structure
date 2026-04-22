@@ -1,0 +1,7 @@
+Speech-Emotion-Recognition/
+│
+├── Speech_Emotion_Recognition.ipynb
+├── README.md
+├── requirements.txt
+├── dataset/ (optional, usually NOT uploaded)
+└── results/
